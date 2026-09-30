@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Symmetry perception and affective responses: a combined EEG/EMG study",
-  "description": "This dataset comprises concurrent EEG and EMG recordings collected during a visual perception task examining symmetry detection and affective responses. Participants viewed visual patterns and made judgments about pattern regularity following stimulus offset, providing insights into the neural and physiological correlates of symmetry perception.",
+  "description": "This dataset contains simultaneous EEG and facial EMG recordings examining symmetry perception and associated affective responses. Participants viewed visual patterns and, after stimulus offset, reported whether each pattern was regular (symmetric) or random. It supports investigation of neural and psychophysiological correlates of the processing of visual symmetry.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -16,28 +16,33 @@
       "term": "EEG"
     },
     {
-      "term": "electromyography"
+      "term": "EMG"
     },
     {
       "term": "symmetry perception"
     },
     {
-      "term": "Visual Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
-    },
-    {
       "term": "affective response"
     },
     {
-      "term": "pattern recognition"
+      "term": "visual perception"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.1016/j.neuropsychologia.2012.10.003",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/on004347",
@@ -45,14 +50,14 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on004347",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
       "identifier": "10.18112/openneuro.ds004347.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on004347",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_specific": "EEG Dataset",
@@ -60,7 +65,7 @@
     "eeg"
   ],
   "sizes": [
-    "2.9 GB (88 files)"
+    "2.69 GB (88 files)"
   ],
   "formats": [
     ".bdf",
@@ -74,5 +79,6 @@
     ".tsv",
     ".yml"
   ],
+  "methods_description": "Participants viewed visual patterns and, after stimulus offset, judged whether each was regular or random while EEG and EMG were recorded.",
   "source_hash": "2d09a54c85463e32b4c4e3acbba6b0bc4de48b4f541f29d842d9cf6404af427a"
 }
